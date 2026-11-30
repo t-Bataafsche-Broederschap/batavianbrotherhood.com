@@ -1,0 +1,6 @@
+import{A as e,K as t,M as n,U as r,v as i}from"../chunks/BSDTuh87.js";import"../chunks/4EkTlYyA.js";var a=n(`<article class="page prose"><h1>About Batavian Brotherhood</h1> <p>Batavian Brotherhood is a research assembly: a group of people who investigate, organise and
+		make data publicly available.</p> <h2>What was a thing?</h2> <p>Historically, a <em>thing</em> was a public and judicial assembly in Germanic and Northern European
+		societies. Free people gathered there to settle disputes, make decisions and discuss matters of shared
+		concern. That spirit of public enquiry informs our use of the word today.</p> <p>We work through sources, datasets and the links between them together. We make what we find
+		freely available, so information that might otherwise remain hidden, scattered or hard to find
+		can be used by anyone.</p> <h2>Imagery</h2> <p>The logo and decorative emblems are <strong>AI-generated</strong>.</p></article>`);function o(n){var o=a();i(`cwls5q`,e=>{r(()=>{t.title=`About · Batavian Brotherhood`})}),e(n,o)}export{o as component};

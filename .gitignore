@@ -7,7 +7,6 @@
 !data-catalogus/
 !fonts/
 !images/
-!over/
 !projecten/
 !regels/
 !styles/
@@ -28,13 +27,14 @@
 !sitemap.xml
 !theme-toggle.js
 
-# SvelteKit-publicatie
+# SvelteKit publication
 !_app/
-!artikelen/
-!begrippen/
-!bronnen/
-!onderzoeken/
-!vragen/
+!/about/
+!/articles/
+!/glossary/
+!/questions/
+!/research/
+!/sources/
 !.nojekyll
 !__data.json
 !release.json

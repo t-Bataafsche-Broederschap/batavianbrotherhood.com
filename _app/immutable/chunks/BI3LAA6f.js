@@ -1,0 +1,1 @@
+import"./MnTFaMA5.js";

@@ -26,6 +26,7 @@
 !search.js
 !sitemap.xml
 !theme-toggle.js
+!world-population.json
 
 # SvelteKit publication
 !_app/
